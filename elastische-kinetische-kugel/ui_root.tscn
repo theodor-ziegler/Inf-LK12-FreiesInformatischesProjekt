@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://dcsu0jwjlsap5"]
+
+[ext_resource type="Script" uid="uid://bh1gbr7syup3d" path="res://ui_root.gd" id="1_78erl"]
+
+[node name="UIRoot" type="PanelContainer" unique_id=1792975169]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_78erl")
+
+[node name="UICenter" type="CenterContainer" parent="." unique_id=109228478]
+layout_mode = 2
+
+[node name="UISplit" type="VBoxContainer" parent="UICenter" unique_id=659764315]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="UICenter/UISplit" unique_id=1042757247]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Elastische Kinetische Kugel"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="Subtitle" type="Label" parent="UICenter/UISplit" unique_id=1740095606]
+layout_mode = 2
+text = "Platzhaltermenü"
+horizontal_alignment = 1
+
+[node name="ButtonVBC" type="VBoxContainer" parent="UICenter/UISplit" unique_id=1093202125]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="CloseBTN" type="Button" parent="UICenter/UISplit/ButtonVBC" unique_id=785521070]
+layout_mode = 2
+text = "Schließen"
+
+[connection signal="pressed" from="UICenter/UISplit/ButtonVBC/CloseBTN" to="." method="_on_close_btn_pressed"]
